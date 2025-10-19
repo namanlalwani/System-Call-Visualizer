@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>System Call Visualizer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #111827; color: #E5E7EB; }
+    .syscall-item { transition: all 0.3s ease; border-left-width: 4px; }
+    .syscall-item:hover { background-color: #374151; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #1F2937; }
+    ::-webkit-scrollbar-thumb { background: #4B5563; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #6B7280; }
+    .chart-bar { transition: width 0.5s ease-in-out; }
+  </style>
+</head>
+<body class="antialiased">
+  <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+    <header class="mb-8 text-center">
+      <h1 class="text-4xl font-bold text-white tracking-tight">System Call Visualizer</h1>
+      <p class="text-lg text-gray-400 mt-2">A real-time visualizer for monitoring system calls.</p>
+    </header>
+
+    <div class="bg-gray-800 p-4 rounded-lg shadow-lg mb-6 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <input type="text" id="pidInput" placeholder="Enter PID to trace..." class="bg-gray-700 text-white placeholder-gray-400 border border-gray-600 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 w-48">
+        <button id="startButton" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-300 shadow-md">Start Tracing</button>
+        <button id="stopButton" class="bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-300 shadow-md hidden">Stop Tracing</button>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <span class="text-sm text-gray-400">Status:</span>
+        <span id="statusIndicator" class="w-3 h-3 rounded-full bg-red-500" title="Disconnected"></span>
+        <span id="statusText" class="text-sm font-medium text-gray-300">Disconnected</span>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <input type="text" id="filterInput" placeholder="Filter calls (e.g., openat)..." class="bg-gray-700 text-white placeholder-gray-400 border border-gray-600 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500 w-48">
+        <button id="clearButton" class="bg-gray-600 hover:bg-gray-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-300">Clear</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="lg:col-span-2 bg-gray-800 p-6 rounded-lg shadow-lg">
+        <h2 class="text-2xl font-semibold mb-4 text-white">Real-Time Timeline View</h2>
+        <div id="timeline" class="h-96 overflow-y-auto pr-2 space-y-2">
+          <div id="placeholder" class="text-gray-500 text-center pt-16"> Waiting for server connection... </div>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+        <h2 class="text-2xl font-semibold mb-4 text-white">Graph & Insights</h2>
+        <div id="stats" class="space-y-2 text-sm">
+          <p>Total Calls: <span id="totalCalls" class="font-bold text-indigo-400">0</span></p>
+          <p>Tracing PID: <span id="tracingPid" class="font-bold text-indigo-400">N/A</span></p>
+        </div>
+        <div id="chart" class="mt-4 h-80 overflow-y-auto"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const startButton = document.getElementById('startButton');
+      const stopButton = document.getElementById('stopButton');
+      const clearButton = document.getElementById('clearButton');
+      const pidInput = document.getElementById('pidInput');
+      const filterInput = document.getElementById('filterInput');
+      const timeline = document.getElementById('timeline');
+      const placeholder = document.getElementById('placeholder');
+      const totalCallsEl = document.getElementById('totalCalls');
+      const tracingPidEl = document.getElementById('tracingPid');
+      const statusIndicator = document.getElementById('statusIndicator');
+      const statusText = document.getElementById('statusText');
+
+      let totalCalls = 0;
+      let syscallsData = [];
+      let syscallCounts = {};
+
+      const socket = io();
+
+      socket.on('connect', () => {
+        statusIndicator.classList.remove('bg-red-500');
+        statusIndicator.classList.add('bg-green-500');
+        statusText.textContent = 'Connected';
+        statusIndicator.title = 'Connected';
+        placeholder.textContent = 'Enter a PID and click "Start Tracing" to begin.';
+      });
+
+      socket.on('disconnect', () => {
+        statusIndicator.classList.remove('bg-green-500');
+        statusIndicator.classList.add('bg-red-500');
+        statusText.textContent = 'Disconnected';
+        statusIndicator.title = 'Disconnected';
+        placeholder.textContent = 'Server disconnected. Please restart the backend and refresh.';
+        if (!stopButton.classList.contains('hidden')) stopButton.click();
+      });
+
+      socket.on('tracing_error', (msg) => {
+        alert(`Error: ${msg.error}`);
+        if (!stopButton.classList.contains('hidden')) stopButton.click();
+      });
+
+      socket.on('tracing_stopped', () => {
+        if (!stopButton.classList.contains('hidden')) {
+          stopButton.click();
+        }
+      });
+
+      socket.on('new_syscall', (msg) => {
+        const newCall = msg.data;
+        syscallsData.push(newCall);
+        syscallCounts[newCall.name] = (syscallCounts[newCall.name] || 0) + 1;
+        totalCalls++;
+        addSyscallToTimeline(newCall);
+        updateStats();
+        updateChart();
+        filterTimeline();
+      });
+
+      function addSyscallToTimeline(call) {
+        const item = document.createElement('div');
+        item.className = 'syscall-item p-3 rounded-lg bg-gray-900 shadow-sm ' + (call.color || 'border-gray-400');
+        item.innerHTML = `
+          <div class="flex justify-between items-center">
+            <span class="font-mono font-bold text-lg text-white">${call.name}</span>
+            <span class="font-mono text-sm px-2 py-1 bg-gray-700 rounded">${call.timestamp || new Date().toLocaleTimeString()}</span>
+          </div>
+          <p class="font-mono text-sm text-gray-400 mt-1">args: ${call.args}</p>
+          <p class="font-mono text-sm text-gray-300 mt-1">ret: <span class="font-bold">${call.ret}</span></p>
+        `;
+        timeline.appendChild(item);
+        timeline.scrollTop = timeline.scrollHeight;
+      }
+
+      function updateStats() {
+        totalCallsEl.textContent = totalCalls;
+        tracingPidEl.textContent = pidInput.value || 'N/A';
+      }
+
+      function updateChart() {
+        const chartData = Object.entries(syscallCounts)
+          .map(([name, count]) => ({ name, count }))
+          .sort((a,b) => b.count - a.count)
+          .slice(0, 10);
+
+        const chartContainer = d3.select("#chart");
+        chartContainer.selectAll("*").remove();
+        if (chartData.length === 0) return;
+
+        const maxCount = d3.max(chartData, d => d.count);
+        const bars = chartContainer.selectAll("div").data(chartData).enter().append("div").attr("class", "mb-2");
+        bars.append("div").attr("class", "flex justify-between items-center text-xs font-mono mb-1")
+            .html(d => `<span class="text-gray-300">${d.name}</span><span class="font-bold text-indigo-300">${d.count}</span>`);
+        const barContainer = bars.append("div").attr("class", "w-full bg-gray-700 rounded-full h-2.5");
+        barContainer.append("div").attr("class", "bg-indigo-500 h-2.5 rounded-full chart-bar")
+          .style("width", "0%")
+          .transition().duration(500)
+          .style("width", d => `${(d.count / maxCount) * 100}%`);
+      }
+
+      function filterTimeline() {
+        const filterText = filterInput.value.toLowerCase();
+        const items = timeline.getElementsByClassName('syscall-item');
+        for (let i = 0; i < items.length; i++) {
+          const callName = items[i].querySelector('.font-mono.font-bold').textContent.toLowerCase();
+          items[i].style.display = (filterText === '' || callName.includes(filterText)) ? 'block' : 'none';
+        }
+      }
+
+      startButton.addEventListener('click', () => {
+        if (!socket.connected) {
+          alert('Not connected to the server. Please ensure the backend is running.');
+          return;
+        }
+        const pid = pidInput.value;
+        if (!pid || !/^\d+$/.test(pid)) {
+          alert('Please enter a valid Process ID (PID).');
+          return;
+        }
+        socket.emit('start_tracing', { pid: pid });
+        placeholder.classList.add('hidden');
+        startButton.classList.add('hidden');
+        stopButton.classList.remove('hidden');
+        pidInput.disabled = true;
+      });
+
+      stopButton.addEventListener('click', () => {
+        socket.emit('stop_tracing');
+        stopButton.classList.add('hidden');
+        startButton.classList.remove('hidden');
+        pidInput.disabled = false;
+      });
+
+      clearButton.addEventListener('click', () => {
+        if(!stopButton.classList.contains('hidden')) {
+          stopButton.click();
+        }
+        timeline.innerHTML = '';
+        timeline.appendChild(placeholder);
+        placeholder.classList.remove('hidden');
+        syscallsData = [];
+        syscallCounts = {};
+        totalCalls = 0;
+        updateStats();
+        updateChart();
+        pidInput.value = '';
+        tracingPidEl.textContent = 'N/A';
+      });
+
+      filterInput.addEventListener('input', filterTimeline);
+    });
+  </script>
+</body>
+</html>
+

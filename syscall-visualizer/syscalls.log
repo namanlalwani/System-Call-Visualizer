@@ -1,0 +1,2560 @@
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "Test program finished\n", 22) = 22
+exit_group(0)                           = ?
++++ exited with 0 +++
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/3>, "Test program finished\n", 22) = 22
+exit_group(0)                           = ?
++++ exited with 0 +++
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "Test program finished\n", 22) = 22
+exit_group(0)                           = ?
++++ exited with 0 +++
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "Test program finished\n", 22) = 22
+exit_group(0)                           = ?
++++ exited with 0 +++
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "tick\n", 5)       = 5
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=100000000}, NULL) = 0
+write(1</dev/pts/1>, "Test program finished\n", 22) = 22
+exit_group(0)                           = ?
++++ exited with 0 +++
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 04: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 4 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 05: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 5 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 06: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 6 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 07: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 7 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 08: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 8 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 09: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 9 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 10: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 10 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 11: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 11 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 12: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 12 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 13: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 13 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 14: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 14 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 15: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 15 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 16: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 16 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 17: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 17 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 18: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 18 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 19: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 19 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 20: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 20 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 21: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 21 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 22: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 22 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 23: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 23 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 24: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 24 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 25: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 25 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 26: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 26 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 27: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 27 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 28: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 28 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 29: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 29 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 30: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 30 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 31: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 31 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 32: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 32 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 33: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 33 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 34: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 34 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 35: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 35 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 36: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 36 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 37: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 37 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 38: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 38 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 39: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 39 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 40: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 40 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 41: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 41 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 42: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 42 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 43: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 43 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 44: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 44 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 45: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 45 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 46: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 46 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 47: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 47 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 48: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 48 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 49: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 49 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 50: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 50 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 51: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 51 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 52: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 52 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 53: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 53 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 54: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 54 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 55: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 55 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 56: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 56 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 57: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 57 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 58: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 58 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 59: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 59 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 60: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 60 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd15dd48a0) = 0
+close(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+unlink("temp_demo.txt")                 = 0
+getpid()                                = 5443
+write(1</dev/pts/1>, "\342\234\205 Visualization Test Program F"..., 53) = 53
+exit_group(0)                           = ?
++++ exited with 0 +++
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 03: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 3 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 04: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 4 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 05: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 5 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 06: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 6 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 07: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 7 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 08: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 8 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 09: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 9 done.\n", 23) = 23
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 10: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 10 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 11: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 11 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 12: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 12 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 13: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 13 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 14: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 14 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 15: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 15 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 16: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 16 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 17: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 17 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 18: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 18 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 19: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 19 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 20: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 20 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 21: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 21 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 22: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 22 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 23: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 23 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 24: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 24 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 25: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 25 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 26: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 26 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 27: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 27 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 28: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 28 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 29: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 29 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 30: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 30 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 31: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 31 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 32: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 32 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 33: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 33 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 34: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 34 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 35: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 35 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 36: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 36 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 37: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 37 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 38: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 38 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 39: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 39 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 40: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 40 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 41: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 41 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 42: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 42 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 43: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 43 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 44: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 44 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 45: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 45 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 46: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 46 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 47: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 47 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 48: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 48 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 49: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 49 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 50: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+openat(AT_FDCWD</home/naman/Downloads/syscall-visualizer>, "/etc/hosts", O_RDONLY) = 4</etc/hosts>
+read(4</etc/hosts>, "127.0.0.1\tlocalhost.localdomain\t", 32) = 32
+close(4</etc/hosts>)                    = 0
+write(1</dev/pts/1>, "Loop iteration 50 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 51: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 51 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 52: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 52 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 53: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 53 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 54: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 54 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 55: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 55 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 56: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 56 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 57: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 57 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 58: writing data to temp_de"..., 39) = 39
+fsync(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>) = 0
+write(1</dev/pts/1>, "Loop iteration 58 done.\n", 24) = 24
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd9c78fd90) = 0
+write(3</home/naman/Downloads/syscall-visualizer/temp_demo.txt>, "Tick 59: writing data to temp_de"..., 39) = 39
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 04: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 4 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd398e8850) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 05: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 5 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd398e8850) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 06: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 6 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd398e8850) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 07: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 7 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd398e8850) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 08: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 8 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd398e8850) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 09: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 9 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd398e8850) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 10: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 10 done.\n", 14) = 14
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7ffd398e8850) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 11: writing to demo_output."..., 36) = 36
+write(1</dev/pts/0>, "Loop 11 done.\n", 14) = 14
+restart_syscall(<... resuming interrupted read ...>) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 03: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 3 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 04: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 4 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 05: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 5 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 06: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 6 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 07: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 7 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 08: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 8 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 09: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 9 done.\n", 13) = 13
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 10: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 10 done.\n", 14) = 14
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 11: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 11 done.\n", 14) = 14
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+write(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>, "Tick 12: writing to demo_output."..., 36) = 36
+write(1</dev/pts/1>, "Loop 12 done.\n", 14) = 14
+clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=5, tv_nsec=0}, 0x7fffe06287b0) = 0
+close(3</home/naman/Downloads/syscall-visualizer/demo_output.txt>) = 0
+getpid()                                = 6324
+write(1</dev/pts/1>, "\342\234\205 Program Finished (PID = 6324"..., 34) = 34
+exit_group(0)                           = ?
++++ exited with 0 +++

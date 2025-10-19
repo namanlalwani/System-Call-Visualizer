@@ -1,0 +1,12 @@
+Tick 01: writing to demo_output.txt
+Tick 02: writing to demo_output.txt
+Tick 03: writing to demo_output.txt
+Tick 04: writing to demo_output.txt
+Tick 05: writing to demo_output.txt
+Tick 06: writing to demo_output.txt
+Tick 07: writing to demo_output.txt
+Tick 08: writing to demo_output.txt
+Tick 09: writing to demo_output.txt
+Tick 10: writing to demo_output.txt
+Tick 11: writing to demo_output.txt
+Tick 12: writing to demo_output.txt
